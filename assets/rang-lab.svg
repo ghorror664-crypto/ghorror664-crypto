@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 186" width="900" height="186" role="img" aria-label="Rang Lab · JavaScript  ·  HTML  ·  CSS">
+<title>Rang Lab · JavaScript  ·  HTML  ·  CSS</title>
+<defs>
+  <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#93b6d0" opacity=".28"/></pattern>
+  <linearGradient id="bg"><stop stop-color="#09162c"/><stop offset="1" stop-color="#162e49"/></linearGradient>
+</defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#fff3d5}
+.mono{font-family:'Courier New',monospace;letter-spacing:1px}
+.accent{fill:#d8fa94}
+@media (prefers-reduced-motion:no-preference){.swatches{animation:fan 4s ease-in-out infinite}@keyframes fan{0%,75%,100%{transform:translateX(0)}36%{transform:translateX(44px)}}}
+</style>
+<rect width="900" height="186" rx="19" fill="url(#bg)"/>
+<path d="M450 0H880Q900 0 900 20V166Q900 186 880 186H385Z" fill="url(#grid)"/>
+<g fill="#d8fa94"><path d="M34 45l8-19h7l-8 19zm11 0 8-19h7l-8 19zm11 0 8-19h7l-8 19z"/></g>
+<text x="84" y="43" font-size="21" font-weight="bold" class="accent mono">01 / FRONTEND</text>
+<text x="31" y="108" font-size="58" letter-spacing="-2.6" font-weight="bold">Rang Lab</text>
+<text x="35" y="153" font-size="24" fill-opacity=".9">JavaScript  ·  HTML  ·  CSS</text>
+
+<g transform="translate(500,26)">
+<g class="swatches">
+<rect x="0" y="16" width="117" height="112" rx="12" fill="#aea2ff" transform="rotate(-12 58 72)"/>
+<rect x="55" y="9" width="117" height="112" rx="12" fill="#ff9061" transform="rotate(-6 110 65)"/>
+</g>
+<rect x="115" width="222" height="134" rx="14" fill="#d8fa94"/>
+<text x="135" y="93" font-size="84" style="fill:#192f29;font-family:Georgia,serif">Aa</text>
+<text x="245" y="54" class="mono" style="fill:#192f29" font-size="23" font-weight="bold">12.18</text>
+<path d="M245 66h69" stroke="#192f29" stroke-width="2"/>
+<text x="246" y="94" font-size="22" class="mono" style="fill:#192f29">AAA</text>
+</g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 186" width="900" height="186" role="img" aria-label="Stockroom API · Python  ·  SQLite  ·  HTTP">
+<title>Stockroom API · Python  ·  SQLite  ·  HTTP</title>
+<defs>
+  <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.1" fill="#93b6d0" opacity=".28"/></pattern>
+  <linearGradient id="bg"><stop stop-color="#09162c"/><stop offset="1" stop-color="#162e49"/></linearGradient>
+</defs>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#fff3d5}
+.mono{font-family:'Courier New',monospace;letter-spacing:1px}
+.accent{fill:#ffab67}
+@media (prefers-reduced-motion:no-preference){.lift{animation:move 3.8s ease-in-out infinite}@keyframes move{0%,70%,100%{transform:translateY(0)}35%{transform:translateY(-17px)}}}
+</style>
+<rect width="900" height="186" rx="19" fill="url(#bg)"/>
+<path d="M450 0H880Q900 0 900 20V166Q900 186 880 186H385Z" fill="url(#grid)"/>
+<g fill="#ffab67"><path d="M34 45l8-19h7l-8 19zm11 0 8-19h7l-8 19zm11 0 8-19h7l-8 19z"/></g>
+<text x="84" y="43" font-size="21" font-weight="bold" class="accent mono">02 / BACKEND</text>
+<text x="31" y="108" font-size="58" letter-spacing="-2.6" font-weight="bold">Stockroom API</text>
+<text x="35" y="153" font-size="24" fill-opacity=".9">Python  ·  SQLite  ·  HTTP</text>
+
+<defs><g id="cube">
+<path d="M0 0l42-21 42 21-42 22z" fill="#ffcf90"/>
+<path d="M0 0l42 22v45L0 45z" fill="#ee864a"/>
+<path d="M42 22L84 0v45L42 67z" fill="#a44832"/>
+<path d="M17-8l9-5 42 22-9 5z" fill="#fff5dc"/><path d="M59 14l9-5v15l-9 5z" fill="#ffdbac"/>
+<path d="M8 32l18 9v8L8 40z" fill="#ffe7c9"/>
+</g></defs>
+<g transform="translate(535 82)"><use href="#cube"/><use href="#cube" x="89"/>
+<g class="lift"><use href="#cube" x="44" y="-36"/></g></g>
+<g class="mono" font-size="23"><text x="739" y="76">+12</text><text x="739" y="119" class="accent">↻ 12</text></g>
+<path d="M732 91h100" stroke="#ffab67" stroke-width="2"/>
+</svg>
