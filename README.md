@@ -1,16 +1,19 @@
-## Hi there 👋
+# Xushnud
 
-<!--
-**ghorror664-crypto/ghorror664-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Frontend · Backend · AI Engineering**
 
-Here are some ideas to get you started:
+I build web applications and experiment with natural language processing for Uzbek speakers.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## [TypeCar Racing ↗](https://typecar-racing.typecar-uz.workers.dev/)
+
+My featured project is a typing game where each keystroke moves your car. The challenge is to stay fast without losing accuracy.
+
+## Selected projects
+
+| Project | Try it | Built with |
+| --- | --- | --- |
+| [Rang Lab](https://github.com/ghorror664-crypto/rang-lab) | Compare text contrast and export a CSS palette | JavaScript, HTML, CSS |
+| [Stockroom API](https://github.com/ghorror664-crypto/stockroom-api) | Submit a stock movement twice and check that it counts once | Python, SQLite, HTTP |
+| [Niyat UZ](https://github.com/ghorror664-crypto/niyat-uz) | Route “Kuryer qachon keladi?” to the delivery queue | Python, NLP, Naive Bayes |
+
+Each of these three projects includes a local example and tests you can run without API keys.
