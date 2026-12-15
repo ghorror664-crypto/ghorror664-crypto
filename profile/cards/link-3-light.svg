@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="94" viewBox="0 0 300 94" role="img" aria-label="Niyat UZ">
+<title>Niyat UZ</title>
+<style>
+/* JetBrains Mono subset, SIL OFL 1.1. See profile/OFL.txt */
+@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAAP0ABAAAAAAB9AAAAOaAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVDYAbBEICoQUgy8LGgABNgIkAzAEIAWEHAcgDAcbOQbInoWxY+1AJEAiVm1teGPUEjzP1/l17qskk9RL0/Vpp8KPGri1GgJ7ACutuGvwQNzP95clEKU7301nZaXV57OJDEh+9D+AOuz+L8sv7PN/7/j+fXzU8Z54J8o4+mGbvzVoTZo0FlAEm9pAcwB+kAAXYETUaRi74AVqBAF+AKAowk2cw0cIMB10kEybOwfxcgHOCkCAqVA91fF86zjnRNkMZN7fYWHirAQTJskxthDGCwTBBeANeyiyddCVGlWjkR71UyJ0zJc1+UEtKPjY5uIP0T4B3sNyYfrUmS9ghJJpIf+fvwbVVt8Bi5sQXgrsJCCR+qwEHAHs51xYtiAUg1DBVgAEgAIG2MkgYCeXUbDdVgbF0m3IuDk2x4WJqH6Ce9HTHvegu9zkugQ8VkiiLQD8APYCH7gaeL6InWEA0UIqkfD7EiCt7eYhbe7Y7NduPXXHV1+JoV3m9O1ffonaXfGVuLXr6Kf6ys/jkV9oWfHLJharDDV7j32ttZ/4kXnFB3vNrzPblf23KomZcfSL4Su/FjGveIujH2rRhimblGYTsaaClktrZuqo1gytpvXY7ffvu/PBAxM6ELriHTn2rr7ybY6+1fXddR8PHfL0G6MJdii71kdD6a4eYzBxnYxi0NlY9Du6eLKoMFysHf/ixgZ916zTqcdHgl+w9MjfvqH50a7e4MjM9XnpM7kZJ3vWvR0XjE0ubiwMn7c+v6OkaqI5aaSkuTSz+drUU8m9y+jevz/wmL33rWeCBGZDgx2HbrVvvdO58yv7q0MlxbfYPPZi12cfeI6GUpy/Ggr+WlxOudj3rYxv0k1W3M1JSTfHWTeh2niAh27ChW5AN9TI2GrsI0CNXU8kbQ7NbKn832sYvwO+/+yRO0Dud5/884okXo02TfNQAAR/VYFKhxDvbIOwbf6qbRy7ujz0ody4G9lIfyeAHxHgdz1eL+FZajmDAqbLGCTjA97it4yIbC8RZbNHiKFaoNbVTdz26zZ4ZIrPEvDbDbGFNbW9FRP0i4mYE9XGMSfMtmDEEtuKAEe7JY566+bYojZ0iYmKyTJgSYStXkzYomFL1m2w9Uct+bLly5Ond16FdvUqlkT/cCvOFTZnfZLH4qat0gYxqy60fpmwJV+up1oGK1gqYzm11zoOBy1ZmJpb51yOgNhFv5clVYDDsWpDuRw5VtgcAeeal21BTETOBq3mPEEgjcG27GzygUh9Tc5urqsBAA==) format("woff2");font-weight:600}
+text{font-family:JB,monospace;font-weight:600;font-variant-ligatures:none}
+.a{transform-box:fill-box;transform-origin:center;animation-duration:12s;animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:ease-in-out}
+
+@keyframes flip{0%,1%{opacity:0;transform:perspective(400px) rotateY(-90deg)}8%,82%{opacity:1;transform:perspective(400px) rotateY(0deg)}90%,100%{opacity:0;transform:perspective(400px) rotateY(90deg)}}
+@media (prefers-reduced-motion:reduce){.a{animation:none!important}}
+</style>
+<rect x="1" y="1" width="298" height="92" rx="24" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<g class="a" style="animation-name:flip;animation-delay:-3370ms"><g transform="translate(49.5 27)"><g transform="scale(1.6666666666666667)"><path d="M3 4h18v13H10l-6 4V4m4 5h8m-8 4h5" stroke="#B31016" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></g><text x="105.5" y="57.35" font-size="30" textLength="144" lengthAdjust="spacingAndGlyphs" text-anchor="start" fill="#1E0B0C">Niyat UZ</text></g>
+</svg>

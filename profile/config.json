@@ -1,0 +1,140 @@
+{
+  "username": "ghorror664-crypto",
+  "name": "Xushnud",
+  "role": "Full-stack developer · AI engineering",
+  "location": "Uzbekistan",
+  "status": "Open to work",
+  "avatar": {
+    "file": "avatar.png",
+    "crop": [
+      58,
+      44,
+      344,
+      344
+    ],
+    "background": "dark"
+  },
+  "about": [
+    [
+      "Take on freelance web projects",
+      "15 Dec 2026"
+    ],
+    [
+      "Teach Niyat UZ to sort Uzbek messages",
+      "12 Dec 2026"
+    ],
+    [
+      "Build TypeCar to race friends by typing",
+      "Dec 2026"
+    ],
+    [
+      "Join GitHub",
+      "27 Jan 2026"
+    ]
+  ],
+  "tools": [
+    [
+      "TypeScript",
+      "Typescript"
+    ],
+    [
+      "JavaScript",
+      "Javascript"
+    ],
+    [
+      "HTML",
+      "Html5"
+    ],
+    [
+      "CSS",
+      "Css"
+    ],
+    [
+      "Python",
+      "Python"
+    ],
+    [
+      "SQLite",
+      "Sqlite"
+    ],
+    [
+      "Node.js",
+      "Nodedotjs"
+    ],
+    [
+      "Git",
+      "Git"
+    ]
+  ],
+  "projects": [
+    {
+      "repo": "typecar",
+      "summary": "Race your friends in real time. Each keystroke moves your car.",
+      "language": "TypeScript",
+      "tags": [
+        "Multiplayer",
+        "Web game"
+      ],
+      "demo": "https://typecar-racing.typecar-uz.workers.dev/",
+      "label": "Play TypeCar"
+    },
+    {
+      "repo": "niyat-uz",
+      "summary": "Sort Uzbek support messages by topic, right in your browser.",
+      "language": "Python",
+      "tags": [
+        "NLP",
+        "Naive Bayes"
+      ],
+      "demo": "https://ghorror664-crypto.github.io/niyat-uz/",
+      "label": "Test Niyat UZ"
+    },
+    {
+      "repo": "rang-lab",
+      "summary": "Preview color contrast and export accessible pairs as CSS.",
+      "language": "JavaScript",
+      "tags": [
+        "WCAG",
+        "CSS"
+      ],
+      "demo": "https://ghorror664-crypto.github.io/rang-lab/",
+      "label": "Try Rang Lab"
+    },
+    {
+      "repo": "stockroom-api",
+      "summary": "Record stock just once, even when clients retry in parallel.",
+      "language": "Python",
+      "tags": [
+        "SQLite",
+        "HTTP"
+      ],
+      "label": "Run Stockroom"
+    }
+  ],
+  "links": [
+    [
+      "GitHub",
+      "Github",
+      "https://github.com/ghorror664-crypto?tab=repositories"
+    ],
+    [
+      "TypeCar",
+      "race",
+      "https://typecar-racing.typecar-uz.workers.dev/"
+    ],
+    [
+      "Rang Lab",
+      "palette",
+      "https://ghorror664-crypto.github.io/rang-lab/"
+    ],
+    [
+      "Niyat UZ",
+      "chat",
+      "https://ghorror664-crypto.github.io/niyat-uz/"
+    ]
+  ],
+  "contact": {
+    "label": "Discuss a project",
+    "url": "https://github.com/ghorror664-crypto/ghorror664-crypto/issues/new?title=Project%20enquiry&body=What%20I%20would%20like%20to%20build%3A%20%0A%0A%3C%21--%20This%20issue%20is%20public.%20Please%20leave%20out%20personal%20or%20confidential%20details.%20--%3E"
+  }
+}

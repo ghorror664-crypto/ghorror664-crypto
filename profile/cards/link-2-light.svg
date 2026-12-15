@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="94" viewBox="0 0 300 94" role="img" aria-label="Rang Lab">
+<title>Rang Lab</title>
+<style>
+/* JetBrains Mono subset, SIL OFL 1.1. See profile/OFL.txt */
+@font-face{font-family:JB;src:url(data:font/woff2;base64,d09GMgABAAAAAAPkABAAAAAAB2AAAAOKAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVDYAXBEICoQMg0QLEgABNgIkAxIEIAWEHAcgDAcb7gVRFJEh++rAGGPYgzXEEeIS6azYgzWU246tS4cl8cW7/S5+ekP6Gg/Ffqy3+wVRSQwhMkRrJEKlFIZQKYXoMl3OrF2I185/8k9895MUd4UVET9GjZ8aW4epnSYYW3n4dr4q/2IRdF2JTSfD3Q18IgOS7tb/Zf6N+x/gHHZjeorCmv9z8dZagPvA89GMRxtGU51FUnIFSmOU5fMEGsidDtSPztqcvyiIgyLREPHEeTxHQzQYE4FWQEqhECq1EGg2ag40piMAo5TwXxBoNm8ZCnw76aL7TRgHjF/mzVGBQ74nC9a3x4GXlkHSpIrDj1nrAB5Napb97y7FjoVJ6HvxgGz5FZM4QmiU6IUwi3rOch9h66brKIRUCJk6AQIkCvRiCfRiWwHaNUq1SQ4+WSXNX+4onYS7bREFC0LQ7wzQCDqBZuzjPaAEhBynBHWER88l08fNHzeNcAh7LBz3Gn64Z/d7SxTHMMUiw3doz1uMg8x9tOcTIWjPC2aeZuAHD5iTgMIIr959NzR8gBBmbmH3M51WrcSAOQQCZMWerAH07iDFEeY1wM6bICLDB4TCMRUvG4gpriIhwnbjscUc4RCQpCjMevoHqerjQVNWB8/j96sskGa0Vmv93WnRvr3LMsuPd4VfhcJvwi78Gh3MRpyeajh9irsqvWH1fnd3lH1zNJHv5UIbu9nJYmXctDQsNknWmE6s+D+/cieERhvcdh0zs9J7PLhK7R5mdB673p9rZy5mcu1teT4jOi5i+BuGwuPCIVw6yd1cdWEZFxVmHdK6rPog3c40MnQ7qHdZtYdmonJ/tbecTEyXcrcJc8JtXH5VlBNVwbOsV5n3WO+yGXx0JV4bpAWlDdytohgABIAUsV/f2JtOj1f8a2SxPsLg29u9y/Dt6+sfP+UW5WZaV0sQ7KtsMiDf22U/FF8ZU+Uhm5CDAkE12uWfqgXcVkg028YStQm3vl8gLLoFUrs9UFhSHi0xqAxzcbUFixqCVv0GdWDN8e6EsaGlgdZk1Uerq8gJK6goKeuzKejT6aJVNPU4tTS1rOVX0FCh01KXF1LQ1VNpny7Asw4PF7dNnpyNjlwJ+ZYrGaijdUP2giK8oFmvpW2L7mfKC/BsmMECAQcV+tCt8uhqqSrIRVdpDfSVtXQpbwXl0b62Hpn11iupgAkPZK2T09Kw3gs23+0P0iuxdGn/wwNC9WU4sHIA) format("woff2");font-weight:600}
+text{font-family:JB,monospace;font-weight:600;font-variant-ligatures:none}
+.a{transform-box:fill-box;transform-origin:center;animation-duration:12s;animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:ease-in-out}
+
+@keyframes flip{0%,1%{opacity:0;transform:perspective(400px) rotateY(-90deg)}8%,82%{opacity:1;transform:perspective(400px) rotateY(0deg)}90%,100%{opacity:0;transform:perspective(400px) rotateY(90deg)}}
+@media (prefers-reduced-motion:reduce){.a{animation:none!important}}
+</style>
+<rect x="1" y="1" width="298" height="92" rx="24" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
+<g class="a" style="animation-name:flip;animation-delay:-3480ms"><g transform="translate(49.5 27)"><g transform="scale(1.6666666666666667)"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" stroke="#B31016" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></g><text x="105.5" y="57.35" font-size="30" textLength="144" lengthAdjust="spacingAndGlyphs" text-anchor="start" fill="#1E0B0C">Rang Lab</text></g>
+</svg>

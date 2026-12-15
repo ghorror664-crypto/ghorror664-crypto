@@ -1,51 +1,113 @@
 <p align="center">
-  <a href="https://typecar-racing.typecar-uz.workers.dev/"><img src="./assets/dusk.webp" width="100%" alt="Xushnud · An evening drive past the turquoise domes of Uzbekistan. Play TypeCar Racing."></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/header-light.svg">
+    <img width="100%" src="./profile/cards/header-light.svg" alt="Xushnud · Full-stack developer · AI engineering · Uzbekistan · Open to work">
+  </picture>
 </p>
 
 <p align="center">
-  <strong>Full-stack development &nbsp; / &nbsp; AI engineering</strong><br>
-  <a href="https://typecar-racing.typecar-uz.workers.dev/">Play TypeCar</a> &nbsp; · &nbsp; <a href="https://ghorror664-crypto.github.io/rang-lab/">Color studio</a> &nbsp; · &nbsp; <a href="https://ghorror664-crypto.github.io/niyat-uz/">Uzbek NLP demo</a> &nbsp; · &nbsp; <a href="./README.uz.md">O‘zbekcha</a>
+  <a href="https://github.com/ghorror664-crypto/ghorror664-crypto/issues/new?title=Project%20enquiry&amp;body=What%20I%20would%20like%20to%20build%3A%20%0A%0A%3C%21--%20This%20issue%20is%20public.%20Please%20leave%20out%20personal%20or%20confidential%20details.%20--%3E">Discuss a project</a> &nbsp; · &nbsp; <a href="https://github.com/ghorror664-crypto/ghorror664-crypto/blob/main/README.uz.md">O‘zbekcha</a>
 </p>
 
-## Salom, I’m Xushnud.
-
-I wanted to race my friends on a keyboard. That’s why I built **[TypeCar Racing](https://typecar-racing.typecar-uz.workers.dev/)**, where typing moves your car. My other projects explore how color affects readability, how servers handle retries, and how software understands Uzbek.
-
-## Selected work
-
-<a href="https://ghorror664-crypto.github.io/rang-lab/">
+<p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/assets/rang-lab-compact.svg">
-    <img width="100%" src="./assets/rang-lab.svg" alt="Rang Lab · Frontend · JavaScript, HTML and CSS">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/about-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/about-light.svg">
+    <img width="100%" src="./profile/cards/about-light.svg" alt="Take on freelance web projects (15 Dec 2026). Teach Niyat UZ to sort Uzbek messages (12 Dec 2026). Build TypeCar to race friends by typing (Dec 2026). Join GitHub (27 Jan 2026)">
   </picture>
-</a>
+</p>
 
-**Rang Lab** lets you test a color pair on your own words and export it as CSS. Try [#767676](https://ghorror664-crypto.github.io/rang-lab/#767676-ffffff) and [#777777](https://ghorror664-crypto.github.io/rang-lab/#777777-ffffff) on white. Only one passes the AA contrast threshold for regular text.
-
-[**Try the studio**](https://ghorror664-crypto.github.io/rang-lab/) &nbsp; · &nbsp; [Source](https://github.com/ghorror664-crypto/rang-lab) &nbsp; · &nbsp; [Contrast tests](https://github.com/ghorror664-crypto/rang-lab/blob/main/test.js)
-
-<a href="https://github.com/ghorror664-crypto/stockroom-api">
+<p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/assets/stockroom-api-compact.svg">
-    <img width="100%" src="./assets/stockroom-api.svg" alt="Stockroom API · Backend · Python, SQLite and HTTP">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/stack-light.svg">
+    <img width="100%" src="./profile/cards/stack-light.svg" alt="Tools · TypeScript, JavaScript, HTML, CSS, Python, SQLite, Node.js, Git">
   </picture>
-</a>
+</p>
 
-**Stockroom API** keeps an inventory update from counting twice. In the parallel test, four clients submit the same shipment of 12 units at once. The ledger records exactly 12.
-
-[**Run the API**](https://github.com/ghorror664-crypto/stockroom-api#readme) &nbsp; · &nbsp; [Transaction logic](https://github.com/ghorror664-crypto/stockroom-api/blob/main/server.py) &nbsp; · &nbsp; [Concurrency test](https://github.com/ghorror664-crypto/stockroom-api/blob/main/test_api.py)
-
-<a href="https://ghorror664-crypto.github.io/niyat-uz/">
+<p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/assets/niyat-uz-compact.svg">
-    <img width="100%" src="./assets/niyat-uz.svg" alt="Niyat UZ · AI engineering · Uzbek language classification in Python">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/stats-light.svg">
+    <img width="49%" src="./profile/cards/stats-light.svg" alt="Public GitHub stats as of 2026-12-15 · Commits 29, PRs 2, Issues 0, Stars 0, Repos 7">
   </picture>
-</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/languages-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/languages-light.svg">
+    <img width="49%" src="./profile/cards/languages-light.svg" alt="Share of code by size on 2026-12-15 · TypeScript 52%, CSS 15%, PLpgSQL 12%, Python 12%, JavaScript 7%, Other 2%">
+  </picture>
+</p>
 
-**Niyat UZ** sorts Uzbek support messages by topic in your browser. Try **Kuryer qachon keladi?** (“When will the courier arrive?”), then **Salom** to see when this small model asks for human review.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/streak-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/streak-light.svg">
+    <img width="100%" src="./profile/cards/streak-light.svg" alt="39 contributions · Current streak 0 days · Longest 3 days Dec 7 - Dec 9 · Dec 2025 to Dec 2026">
+  </picture>
+</p>
 
-[**Test a message**](https://ghorror664-crypto.github.io/niyat-uz/) &nbsp; · &nbsp; [Python model](https://github.com/ghorror664-crypto/niyat-uz/blob/main/model.py) &nbsp; · &nbsp; [Evaluation and limits](https://github.com/ghorror664-crypto/niyat-uz#evidence-and-limits)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/projects-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/projects-light.svg">
+    <img width="100%" src="./profile/cards/projects-light.svg" alt="Selected projects · Open a card to see its repository">
+  </picture>
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/ghorror664-crypto/typecar"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/project-0-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/project-0-light.svg">
+    <img width="49%" src="./profile/cards/project-0-light.svg" alt="typecar · Race your friends in real time. Each keystroke moves your car. TypeScript, Multiplayer, Web game">
+  </picture></a>
+  <a href="https://github.com/ghorror664-crypto/niyat-uz"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/project-1-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/project-1-light.svg">
+    <img width="49%" src="./profile/cards/project-1-light.svg" alt="niyat-uz · Sort Uzbek support messages by topic, right in your browser. Python, NLP, Naive Bayes">
+  </picture></a>
+</p>
 
-**How would you say it in Uzbek?** [Suggest a made-up support message](https://github.com/ghorror664-crypto/niyat-uz/issues/new?title=Uzbek%20example) that might confuse the classifier. Please leave out personal details.
+<p align="center">
+  <a href="https://github.com/ghorror664-crypto/rang-lab"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/project-2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/project-2-light.svg">
+    <img width="49%" src="./profile/cards/project-2-light.svg" alt="rang-lab · Preview color contrast and export accessible pairs as CSS. JavaScript, WCAG, CSS">
+  </picture></a>
+  <a href="https://github.com/ghorror664-crypto/stockroom-api"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/project-3-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/project-3-light.svg">
+    <img width="49%" src="./profile/cards/project-3-light.svg" alt="stockroom-api · Record stock just once, even when clients retry in parallel. Python, SQLite, HTTP">
+  </picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ghorror664-crypto?tab=repositories"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/link-0-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/link-0-light.svg">
+    <img width="23%" src="./profile/cards/link-0-light.svg" alt="GitHub">
+  </picture></a>
+  <a href="https://typecar-racing.typecar-uz.workers.dev/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/link-1-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/link-1-light.svg">
+    <img width="23%" src="./profile/cards/link-1-light.svg" alt="TypeCar">
+  </picture></a>
+  <a href="https://ghorror664-crypto.github.io/rang-lab/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/link-2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/link-2-light.svg">
+    <img width="23%" src="./profile/cards/link-2-light.svg" alt="Rang Lab">
+  </picture></a>
+  <a href="https://ghorror664-crypto.github.io/niyat-uz/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/link-3-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/link-3-light.svg">
+    <img width="23%" src="./profile/cards/link-3-light.svg" alt="Niyat UZ">
+  </picture></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghorror664-crypto/ghorror664-crypto/main/profile/cards/footer-light.svg">
+    <img width="100%" src="./profile/cards/footer-light.svg" alt="git push origin main · Everything up-to-date">
+  </picture>
+</p>
